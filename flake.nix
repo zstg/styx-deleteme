@@ -14,7 +14,7 @@
             enable = true;
             repo = "zstg/styx";
             # With signing:
-            publicKey = "my-cache-1:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=";
+            publicKey = "styx-cache:HmPViDPq3YwE+znad4CWugaZYEhN9uCjKurAtmOwrZo=";
             # Without signing (personal use only):
             # requireSignatures = false;
           };
